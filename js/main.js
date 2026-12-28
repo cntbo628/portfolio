@@ -10,16 +10,25 @@
     const designWidth = Math.max(root.scrollWidth || root.offsetWidth || 1440, 1);
     let scaleRaf = null;
 
-    const updateViewportScale = () => {
-      scaleRaf = null;
-      const availableWidth = document.documentElement.clientWidth || window.innerWidth;
-      const scale = Math.min(1, availableWidth / designWidth);
-      root.style.transform = `scale(${scale})`;
+const updateViewportScale = () => {
+  scaleRaf = null;
+  const availableWidth = document.documentElement.clientWidth || window.innerWidth;
 
-      if (root.parentElement) {
-        root.parentElement.style.height = `${Math.ceil(root.offsetHeight * scale)}px`;
-      }
-    };
+  if (availableWidth <= 900) {
+    root.style.transform = "none";
+    if (root.parentElement) {
+      root.parentElement.style.height = "auto";
+    }
+    return;
+  }
+
+  const scale = Math.min(1, availableWidth / designWidth);
+  root.style.transform = `scale(${scale})`;
+
+  if (root.parentElement) {
+    root.parentElement.style.height = `${Math.ceil(root.offsetHeight * scale)}px`;
+  }
+};
 
     const scheduleScaleUpdate = () => {
       if (scaleRaf !== null) return;
