@@ -1,138 +1,198 @@
 /* ==========================================================================
-   BASE RESET & VIEWPORT CONTAINER
+   MAIN CONTAINER
    ========================================================================== */
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
 
 html,
 body {
   margin: 0;
   padding: 0;
-  width: 100%;
-  background-color: #f3f3ec;
-  color: #191918;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-img {
-  display: block;
   max-width: 100%;
-  height: auto;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
+  overflow-x: hidden;
+  background-color: #202722;
 }
 
 .bobo-chau-portfolio-viewport {
   width: 100%;
-  min-height: 100vh;
+  overflow-x: clip;
   display: flex;
   justify-content: center;
-  overflow-x: clip;
 }
 
 .bobo-chau-portfolio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  position: relative;
   width: 100%;
-  max-width: 1440px;
-  min-width: 0;
-  background-color: #f3f3ec;
-  border-left: 1px solid #d6d5cc;
-  border-right: 1px solid #d6d5cc;
+  background-color: #f8f8f4;
+  border: 1px solid #000000;
   transform-origin: top center;
+  will-change: transform;
 }
 
+
 /* ==========================================================================
-   NAVIGATION & SECTIONS (DESKTOP BASELINE)
+   NAVIGATION
    ========================================================================== */
-.bobo-chau-portfolio .navigation,
-.bobo-chau-portfolio .introduction,
-.bobo-chau-portfolio .design-projects,
-.bobo-chau-portfolio .research-projects,
-.bobo-chau-portfolio .about-and-CV,
-.bobo-chau-portfolio .gallery,
-.bobo-chau-portfolio .contact {
-  width: 100%;
-  padding-left: 64px;
-  padding-right: 64px;
-}
 
 .bobo-chau-portfolio .navigation {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-top: 28px;
-  padding-bottom: 20px;
-  border-bottom: 1px solid #d6d5cc;
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 30px 80px 24px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
 }
+
+.bobo-chau-portfolio .navigation-links {
+  display: flex;
+  align-items: center;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.bobo-chau-portfolio .text-wrapper {
+  position: relative;
+  flex: 1;
+  margin-top: -1px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
+  color: #202722;
+  font-size: 24px;
+  letter-spacing: 0;
+  line-height: 32.4px;
+}
+
+.bobo-chau-portfolio .section-links {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 36px;
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.bobo-chau-portfolio .research {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #202722;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 18.9px;
+  white-space: nowrap;
+}
+
+.bobo-chau-portfolio .div {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  height: 1px;
+  background-color: #cfd2c9;
+}
+
+
+/* ==========================================================================
+   INTRODUCTION / HERO SECTION
+   ========================================================================== */
 
 .bobo-chau-portfolio .introduction {
   display: flex;
   flex-direction: column;
-  gap: 20px;
-  padding-top: 64px;
-  padding-bottom: 64px;
-  border-bottom: 1px solid #d6d5cc;
+  height: 371px;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 58px 80px 68px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.bobo-chau-portfolio .div-2 {
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.bobo-chau-portfolio .p {
+  position: relative;
+  flex: 1;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #4d60a0;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16.2px;
 }
 
 .bobo-chau-portfolio .text-wrapper-2 {
-  margin: 0;
-  font-size: 150px;
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Medium", Helvetica;
   font-weight: 500;
-  line-height: 0.96;
-  letter-spacing: -0.055em;
-  color: #191918;
+  color: #202722;
+  font-size: 150px;
+  letter-spacing: -9px;
+  line-height: 165px;
 }
 
+
 /* ==========================================================================
-   DESIGN PROJECTS & SLIDESHOW BANNERS
+   DESIGN PROJECTS SECTION
    ========================================================================== */
+
 .bobo-chau-portfolio .design-projects {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: 28px;
-  padding-top: 48px;
-  padding-bottom: 84px;
-  border-bottom: 1px solid #d6d5cc;
-}
-
-.bobo-chau-portfolio .design-projects .div-2 {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 24px;
+  padding: 32px 80px 150px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
 }
 
 .bobo-chau-portfolio .element-DESIGN-PROJECTS {
-  font-size: 13px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: #4f4f4b;
+  position: relative;
+  width: 149px;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #4d60a0;
+  font-size: 12px;
+  text-align: right;
+  letter-spacing: 0;
+  line-height: 16.2px;
 }
 
 .bobo-chau-portfolio .design-project-grid {
   display: flex;
-  gap: 24px;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  position: relative;
+  align-self: stretch;
   width: 100%;
+  flex: 0 0 auto;
 }
 
 .bobo-chau-portfolio .project-slideshow {
+  display: block;
   position: relative;
   flex: 1 1 0;
-  min-width: 0;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border-radius: 6px;
-  background-color: #1d1e1c;
+  width: 100%;
+  aspect-ratio: 4 / 1;
+  min-height: 240px;
 }
 
 .bobo-chau-portfolio .project-slideshow .banner-playground,
@@ -141,458 +201,883 @@ a {
 .bobo-chau-portfolio .project-slideshow .banner-church,
 .bobo-chau-portfolio .project-slideshow .banner-ashley,
 .bobo-chau-portfolio .project-slideshow .banner-weed {
+  display: none;
+  flex-direction: column-reverse;
+  box-sizing: border-box;
+  position: absolute;
+  inset: 0;
   width: 100%;
-  height: 100%;
-  padding: 28px;
+  aspect-ratio: 4 / 1;
+  padding: 1%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.bobo-chau-portfolio .project-slideshow .banner-playground {
   display: flex;
-  flex-direction: column;
-  justify-content: flex-end;
-  color: #f3f3ec;
+}
+
+.bobo-chau-portfolio .project-slideshow .banner.is-active {
+  display: flex;
+}
+
+.bobo-chau-portfolio .banner-playground { background-image: url("./img/banner-playground.png"); }
+.bobo-chau-portfolio .banner-village { background-image: url("./img/banner-village.png"); }
+.bobo-chau-portfolio .banner-contest { background-image: url("./img/banner-contest.png"); }
+.bobo-chau-portfolio .banner-church { background-image: url("./img/banner-church.png"); }
+.bobo-chau-portfolio .banner-ashley { background-image: url("./img/banner-ashley.png"); }
+.bobo-chau-portfolio .banner-weed { background-image: url("./img/banner-weed.png"); }
+
+.bobo-chau-portfolio .project-slideshow .dimmer,
+.bobo-chau-portfolio .project-slideshow .feature-project-headliner,
+.bobo-chau-portfolio .project-slideshow .feature-project-title {
+  visibility: hidden;
+}
+
+.bobo-chau-portfolio .project-slideshow .dimmer {
+  position: absolute;
+  inset: 0;
+  background: #000000;
+  opacity: 0.45;
 }
 
 .bobo-chau-portfolio .project-slideshow .feature-project-headliner,
 .bobo-chau-portfolio .project-slideshow .feature-project-title {
-  margin: 0;
-  font-size: 32px;
-  font-weight: 500;
-  line-height: 1.08;
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: auto;
+  color: #ffffff;
+  font-family: "Inter-Bold", Helvetica, sans-serif;
+  font-size: clamp(24px, 4vw, 62px);
+  letter-spacing: 0;
+  line-height: 1.05;
 }
 
+.bobo-chau-portfolio .project-slideshow .feature-project-headliner {
+  font-weight: 700;
+  font-style: italic;
+}
+
+.bobo-chau-portfolio .project-slideshow .feature-project-title {
+  font-weight: 400;
+}
+
+.bobo-chau-portfolio .project-slideshow .banner.is-masked .dimmer,
+.bobo-chau-portfolio .project-slideshow .banner.is-masked .feature-project-headliner,
+.bobo-chau-portfolio .project-slideshow .banner.is-masked .feature-project-title {
+  visibility: visible;
+}
+
+.info-panel-slideshow {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.62);
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.info-panel-slideshow.is-open {
+  display: flex;
+}
+
+.info-panel-slideshow .info-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  width: 80%;
+  max-width: 1100px;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 24px;
+  gap: 16px;
+  background-color: #1E1E1E;
+  box-sizing: border-box;
+}
+
+.info-panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  height: auto;
+}
+
+.info-panel-context {
+  margin: 0;
+  text-align: left;
+  font-family: "Inter-Medium", Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  white-space: pre-line;
+  color: #4D60A0;
+}
+
+.slideshow-panel-close {
+  flex-shrink: 0;
+  margin-left: auto;
+  background: transparent;
+  border: 0;
+  color: #D9D9D9;
+  font: 24px/1 Arial, sans-serif;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.info-panel-image-wrap {
+  width: 100%;
+}
+
+.info-panel-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 45vh;
+  object-fit: contain;
+}
+
+.info-panel-title {
+  margin: 0;
+  text-align: left;
+  font-family: "Inter-Bold", Helvetica, sans-serif;
+  font-size: 26px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+
+.info-panel-description {
+  margin: 0;
+  text-align: left;
+  font-family: "Inter-Regular", Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #FFFFFF;
+}
+
+.info-panel-tags {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: right;
+  font-family: "Inter-Medium", Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #4D60A0;
+}
+
+
 /* ==========================================================================
-   RESEARCH PROJECTS GRID
+   RESEARCH PROJECTS SECTION
    ========================================================================== */
+
 .bobo-chau-portfolio .research-projects {
   display: flex;
   flex-direction: column;
-  gap: 36px;
-  padding-top: 56px;
-  padding-bottom: 72px;
-  border-bottom: 1px solid #d6d5cc;
+  height: auto;
+  min-height: 997px;
+  align-items: flex-start;
+  gap: 30px;
+  padding: 32px 80px 80px;
+  background-color: #eef0e8;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.bobo-chau-portfolio .research-areas {
+  position: relative;
+  flex: 1;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #4d60a0;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16.8px;
 }
 
 .bobo-chau-portfolio .featured-research,
 .bobo-chau-portfolio .featured-research-2 {
   display: flex;
-  gap: 40px;
+  align-items: flex-start;
+  gap: 5%;
+  position: relative;
+  align-self: stretch;
   width: 100%;
+  flex: 0 0 auto;
 }
 
 .bobo-chau-portfolio .neurohci-research,
 .bobo-chau-portfolio .smart-home-research,
 .bobo-chau-portfolio .urban,
 .bobo-chau-portfolio .digital {
-  flex: 1 1 0;
-  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.bobo-chau-portfolio .digital {
+  overflow: hidden;
+}
+
+.bobo-chau-portfolio .neurohci-typographic,
+.bobo-chau-portfolio .codesign-banner,
+.bobo-chau-portfolio .urban-banner,
+.bobo-chau-portfolio .light-photo {
+  display: flex;
+  height: auto;
+  aspect-ratio: 16 / 7;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  background-size: cover;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+}
+
+.bobo-chau-portfolio .neurohci-typographic { background-image: url("img/research-BCI.png"); }
+.bobo-chau-portfolio .codesign-banner { background-image: url("img/research-codesign.png"); }
+.bobo-chau-portfolio .urban-banner { background-image: url("img/research-urban.png"); }
+.bobo-chau-portfolio .light-photo { background-image: url("img/research-digital.png"); }
+
+.bobo-chau-portfolio .text-wrapper-3 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #202722;
+  font-size: 25px;
+  letter-spacing: 0;
+  line-height: 35px;
+}
+
+.bobo-chau-portfolio .text-wrapper-4 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #646b64;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 21px;
+}
+
+.bobo-chau-portfolio .conflict-resolution {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #646b64;
+  font-size: 16px;
+  letter-spacing: 0;
+  line-height: 22.4px;
 }
 
 .bobo-chau-portfolio .research-divider {
-  height: 1px;
+  position: relative;
+  align-self: stretch;
   width: 100%;
-  background-color: #d6d5cc;
+  height: 1px;
+  margin-bottom: -46px;
+  background-color: #cfd2c9;
 }
 
+.bobo-chau-portfolio .info-panel-research {
+  display: flex;
+  width: 63px;
+  height: 128px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: calc(50% - 64px);
+  left: calc(50% - 31px);
+}
+
+.bobo-chau-portfolio .info-panel-2 {
+  position: relative;
+  width: 100%;
+  max-width: 939px;
+  height: auto;
+  margin: 0;
+}
+
+
 /* ==========================================================================
-   ABOUT & CV SECTION
+   ABOUT AND CV SECTION
    ========================================================================== */
+
 .bobo-chau-portfolio .about-and-CV {
-  padding-top: 64px;
-  padding-bottom: 72px;
-  border-bottom: 1px solid #d6d5cc;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 64px 80px 80px;
+  position: relative;
+  align-self: stretch;
+  gap: 10%;
+  width: 100%;
+  height: auto;
+  flex: 0 0 auto;
 }
 
 .bobo-chau-portfolio .cv-content-holder {
   display: flex;
-  gap: 56px;
+  flex-direction: row;
   align-items: flex-start;
+  padding: 5% 0;
+  position: relative;
+  align-self: stretch;
+  gap: 10%;
   width: 100%;
+  flex: 0 0 auto;
 }
 
 .bobo-chau-portfolio .CV-columns {
-  flex: 0 0 34%;
-  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5%;
+  flex: 0 0 auto;
+  position: relative;
+  align-self: stretch;
+  width: 33%;
 }
 
-.bobo-chau-portfolio .education-and {
-  flex: 1 1 0;
-  min-width: 0;
+.bobo-chau-portfolio .profile-photograph {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.5;
+  background-image: url(./img/cv-photo.png);
+  background-size: cover;
+  background-position: 50% 50%;
+  background-repeat: no-repeat;
+}
+
+.bobo-chau-portfolio .bobo-chau-CV {
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  aspect-ratio: 1.51;
+  object-fit: cover;
 }
 
 .bobo-chau-portfolio .text-wrapper-5 {
-  margin: 0 0 18px;
+  height: 72px;
+  font-family: "Inter-SemiBold", Helvetica;
+  font-weight: 600;
   font-size: 64px;
+  line-height: 89.6px;
+  white-space: nowrap;
+  position: relative;
+  align-self: stretch;
+  color: #202722;
+  letter-spacing: 0;
+}
+
+.bobo-chau-portfolio .bobo-chau {
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  font-size: 19px;
+  line-height: 26.6px;
+  position: relative;
+  align-self: stretch;
+  color: #202722;
+  letter-spacing: 0;
+}
+
+.bobo-chau-portfolio .span {
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #202722;
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 26.6px;
+}
+
+.bobo-chau-portfolio .text-wrapper-6 {
+  font-size: 12px;
+  line-height: 16.8px;
+}
+
+.bobo-chau-portfolio .education-and {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 66%;
+  height: auto;
+  gap: 36px;
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+}
+
+.bobo-chau-portfolio .text-wrapper-7,
+.bobo-chau-portfolio .text-wrapper-10 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Medium", Helvetica;
   font-weight: 500;
-  line-height: 1.02;
-  letter-spacing: -0.04em;
+  color: #202722;
+  font-size: 23px;
+  letter-spacing: 0;
+  line-height: 32.2px;
+}
+
+.bobo-chau-portfolio .text-wrapper-7 {
+  margin-top: -1px;
 }
 
 .bobo-chau-portfolio .div-3 {
+  gap: 28px;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
   display: flex;
-  gap: 24px;
-  padding: 14px 0;
-  border-top: 1px solid #d6d5cc;
+  align-items: flex-start;
+  position: relative;
 }
 
 .bobo-chau-portfolio .text-wrapper-8 {
-  flex: 0 0 140px;
-  font-size: 14px;
-  color: #5b5b56;
+  position: relative;
+  width: 112px;
+  margin-top: -1px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #646b64;
+  font-size: 13px;
+  letter-spacing: 0;
+  line-height: 18.2px;
 }
+
+.bobo-chau-portfolio .div-4 {
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-start;
+  position: relative;
+}
+
+.bobo-chau-portfolio .text-wrapper-9 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #202722;
+  font-size: 19px;
+  letter-spacing: 0;
+  line-height: 26.6px;
+}
+
 
 /* ==========================================================================
    GALLERY SECTION
    ========================================================================== */
+
 .bobo-chau-portfolio .gallery {
   display: flex;
   flex-direction: column;
-  gap: 32px;
-  padding-top: 64px;
-  padding-bottom: 72px;
+  align-items: flex-start;
+  gap: 36px;
+  padding: 64px 80px 80px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #eef0e8;
 }
 
 .bobo-chau-portfolio .title {
-  margin: 0;
-  font-size: 150px;
+  position: relative;
+  align-self: stretch;
+  height: 216px;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
   font-weight: 500;
-  line-height: 0.96;
-  letter-spacing: -0.055em;
+  color: transparent;
+  font-size: 150px;
+  letter-spacing: -9px;
+  line-height: 165px;
 }
 
-.bobo-chau-portfolio .text-wrapper-11,
-.bobo-chau-portfolio .text-wrapper-12 {
-  letter-spacing: -0.055em;
-}
+.bobo-chau-portfolio .text-wrapper-11 { color: #202722; letter-spacing: -13.5px; }
+.bobo-chau-portfolio .text-wrapper-12 { color: #4d60a0; letter-spacing: -13.5px; }
 
 .bobo-chau-portfolio .gallery-slot {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  width: 100%;
+  height: auto;
+  position: relative;
 }
 
 .bobo-chau-portfolio .gallery-slot > div {
+  position: relative;
+  width: 100%;
+  height: fit-content;
   display: flex;
+  align-items: flex-start;
+}
+
+.bobo-chau-portfolio .A1, .bobo-chau-portfolio .A2,
+.bobo-chau-portfolio .B1, .bobo-chau-portfolio .B2,
+.bobo-chau-portfolio .C1, .bobo-chau-portfolio .C2,
+.bobo-chau-portfolio .D1, .bobo-chau-portfolio .D2,
+.bobo-chau-portfolio .E1, .bobo-chau-portfolio .E2,
+.bobo-chau-portfolio .F1, .bobo-chau-portfolio .F2,
+.bobo-chau-portfolio .G1, .bobo-chau-portfolio .G2,
+.bobo-chau-portfolio .H1, .bobo-chau-portfolio .H2,
+.bobo-chau-portfolio .I1, .bobo-chau-portfolio .I2,
+.bobo-chau-portfolio .J1, .bobo-chau-portfolio .J2,
+.bobo-chau-portfolio .K1, .bobo-chau-portfolio .K2 {
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  aspect-ratio: 1;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bobo-chau-portfolio .A1 { background-image: url("img/gallery-A1.png"); }
+.bobo-chau-portfolio .A2 { background-image: url("img/gallery-A2.png"); }
+.bobo-chau-portfolio .B1 { background-image: url("img/gallery-B1.png"); }
+.bobo-chau-portfolio .B2 { background-image: url("img/gallery-B2.png"); }
+.bobo-chau-portfolio .C1 { background-image: url("img/gallery-C1.png"); }
+.bobo-chau-portfolio .C2 { background-image: url("img/gallery-C2.png"); }
+.bobo-chau-portfolio .D1 { background-image: url("img/gallery-D1.png"); }
+.bobo-chau-portfolio .D2 { background-image: url("img/gallery-D2.png"); }
+.bobo-chau-portfolio .E1 { background-image: url("img/gallery-E1.png"); }
+.bobo-chau-portfolio .E2 { background-image: url("img/gallery-E2.png"); }
+.bobo-chau-portfolio .F1 { background-image: url("img/gallery-F1.png"); }
+.bobo-chau-portfolio .F2 { background-image: url("img/gallery-F2.png"); }
+.bobo-chau-portfolio .G1 { background-image: url("img/gallery-G1.png"); }
+.bobo-chau-portfolio .G2 { background-image: url("img/gallery-G2.png"); }
+.bobo-chau-portfolio .H1 { background-image: url("img/gallery-H1.png"); }
+.bobo-chau-portfolio .H2 { background-image: url("img/gallery-H2.png"); }
+.bobo-chau-portfolio .I1 { background-image: url("img/gallery-I1.png"); }
+.bobo-chau-portfolio .I2 { background-image: url("img/gallery-I2.png"); }
+.bobo-chau-portfolio .J1 { background-image: url("img/gallery-J1.png"); }
+.bobo-chau-portfolio .J2 { background-image: url("img/gallery-J2.png"); }
+.bobo-chau-portfolio .K1 { background-image: url("img/gallery-K1.png"); }
+.bobo-chau-portfolio .K2 { background-image: url("img/gallery-K2.png"); }
+
+.bobo-chau-portfolio .info-panel-gallery,
+.bobo-chau-portfolio .info-panel-wrapper {
+  display: flex;
+  width: 96%;
+  max-width: 1278px;
+  align-items: center;
+  justify-content: center;
+  position: absolute;
+  top: calc(50% - 136px);
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.bobo-chau-portfolio .info-panel-3 {
+  position: relative;
+  flex: 1;
+  flex-grow: 1;
+  height: 273px;
+}
+
+
+/* ==========================================================================
+   CONTACT / FOOTER SECTION
+   ========================================================================== */
+
+.bobo-chau-portfolio .contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+  padding: 50px 80px 30px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+  background-color: #202722;
+}
+
+.bobo-chau-portfolio .text-wrapper-13 {
+  position: relative;
+  align-self: stretch;
+  margin-top: -1px;
+  font-family: "Inter-Medium", Helvetica;
+  font-weight: 500;
+  color: #c7cfc2;
+  font-size: 11px;
+  letter-spacing: 0;
+  line-height: 15.4px;
+}
+
+.bobo-chau-portfolio .text-wrapper-14 {
+  position: relative;
+  align-self: stretch;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #f9f8f4;
+  font-size: 58px;
+  letter-spacing: 0;
+  line-height: 81.2px;
+}
+
+.bobo-chau-portfolio .contact-information {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.bobo-chau-portfolio .text-wrapper-15 {
+  position: relative;
+  flex: 1;
+  margin-top: -1px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #f9f8f4;
+  font-size: 18px;
+  letter-spacing: 0;
+  line-height: 25.2px;
+}
+
+.bobo-chau-portfolio .footer-divider {
+  height: 1px;
+  background-color: #566054;
+  position: relative;
+  align-self: stretch;
+  width: 100%;
+}
+
+.bobo-chau-portfolio .text-wrapper-16 {
+  position: relative;
+  flex: 1;
+  margin-top: -1px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #c7cfc2;
+  font-size: 12px;
+  letter-spacing: 0;
+  line-height: 16.8px;
+}
+
+.bobo-chau-portfolio .text-wrapper-17 {
+  position: relative;
+  width: fit-content;
+  margin-top: -1px;
+  font-family: "Inter-Regular", Helvetica;
+  font-weight: 400;
+  color: #c7cfc2;
+  font-size: 11px;
+  letter-spacing: 0;
+  line-height: 15.4px;
+  white-space: nowrap;
+}
+
+
+/* ==========================================================================
+   RESEARCH + GALLERY DETAIL PANELS
+   ========================================================================== */
+
+.portfolio-detail-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.62);
+  box-sizing: border-box;
+}
+
+.portfolio-detail-modal.is-open {
+  display: flex;
+}
+
+.portfolio-detail-modal .info-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  text-align: left;
+  width: 80%;
+  max-width: 1100px;
+  max-height: 92vh;
+  overflow-y: auto;
+  padding: 24px;
+  gap: 16px;
+  background-color: #1E1E1E;
+  box-sizing: border-box;
+}
+
+.portfolio-detail-modal .info-panel-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
   gap: 16px;
   width: 100%;
 }
 
-.bobo-chau-portfolio .gallery-slot img {
-  flex: 1 1 0;
-  min-width: 0;
-  object-fit: cover;
-}
-
-/* ==========================================================================
-   CONTACT & FOOTER
-   ========================================================================== */
-.bobo-chau-portfolio .contact {
-  display: flex;
-  flex-direction: column;
-  gap: 28px;
-  padding-top: 64px;
-  padding-bottom: 48px;
-  background-color: #1c1c1a;
-  color: #f3f3ec;
-}
-
-.bobo-chau-portfolio .text-wrapper-14 {
+.portfolio-detail-modal .info-panel-context {
   margin: 0;
-  font-size: 64px;
-  font-weight: 500;
-  line-height: 1.06;
-  letter-spacing: -0.035em;
+  white-space: pre-line;
+  text-align: left;
+  font-family: "Inter-Medium", Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #4D60A0;
 }
 
-.bobo-chau-portfolio .text-wrapper-15 {
-  font-size: 20px;
+.portfolio-detail-modal .slideshow-panel-close {
+  flex-shrink: 0;
+  margin-left: auto;
+  background: transparent;
+  border: 0;
+  color: #D9D9D9;
+  font: 24px/1 Arial, sans-serif;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.portfolio-detail-modal .info-panel-image-wrap {
+  width: 100%;
+}
+
+.portfolio-detail-modal .info-panel-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 45vh;
+  object-fit: contain;
+}
+
+.portfolio-detail-modal .info-panel-title {
+  margin: 0;
+  text-align: left;
+  font-family: "Inter-Bold", Helvetica, sans-serif;
+  font-size: 26px;
+  line-height: 1.2;
+  color: #FFFFFF;
+}
+
+.portfolio-detail-modal .info-panel-description {
+  margin: 0;
+  text-align: left;
+  font-family: "Inter-Regular", Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #FFFFFF;
+  white-space: pre-line;
+}
+
+.portfolio-detail-modal .info-panel-tags {
+  margin: 0;
+  padding-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  text-align: right;
+  font-family: "Inter-Medium", Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.4;
+  color: #4D60A0;
+}
+
+.bobo-chau-portfolio .has-detail-panel {
+  cursor: pointer;
+}
+
+.bobo-chau-portfolio .has-detail-panel:focus-visible {
+  outline: 2px solid #4D60A0;
+  outline-offset: 4px;
+}
+
+/* Research popups follow the supplied research-slide layout. */
+.portfolio-detail-modal.is-research-detail .info-panel {
+  width: 100%;
+  max-width: 1200px;
+  padding: 28px;
+  gap: 18px;
+  background-color: #1E1E1E;
+}
+
+.portfolio-detail-modal.is-research-detail .info-panel-image-wrap {
+  display: none;
+}
+
+.portfolio-detail-modal.is-research-detail .info-panel-title {
+  font-family: "Inter-Regular", Helvetica, sans-serif;
+  font-size: 38px;
+  line-height: 1.15;
+  font-weight: 400;
+}
+
+.portfolio-detail-modal.is-research-detail .info-panel-description {
+  max-width: 100%;
+  font-size: 15px;
   line-height: 1.4;
 }
 
-.bobo-chau-portfolio .contact .div-2 {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 24px;
-  padding-top: 20px;
-  border-top: 1px solid rgba(243, 243, 236, 0.2);
-  font-size: 13px;
-  letter-spacing: 0.06em;
+.portfolio-detail-modal.is-research-detail .info-panel-description p {
+  margin: 0 0 14px;
 }
 
-/* ==========================================================================
-   MODALS (BODY-MOUNTED CENTERING)
-   ========================================================================== */
-.info-panel-slideshow,
-.portfolio-detail-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px;
-  background-color: rgba(18, 18, 17, 0.72);
-  overflow-y: auto;
+.portfolio-detail-modal.is-research-detail .info-panel-description p:last-child {
+  margin-bottom: 0;
 }
 
-.info-panel-slideshow .info-panel,
-.portfolio-detail-modal .info-panel {
-  width: min(920px, 100%);
-  max-height: 90vh;
-  overflow-y: auto;
-  padding: 28px;
-  border-radius: 10px;
-  background-color: #f3f3ec;
-  color: #191918;
+.portfolio-detail-modal.is-research-detail .research-credits {
+  align-self: flex-end;
+  margin-top: 24px;
+  text-align: right;
+  white-space: pre-line;
+  color: #4D60A0;
+  font-family: "Inter-Medium", Helvetica, sans-serif;
+  font-size: 11px;
+  line-height: 1.4;
 }
 
-/* ==========================================================================
-   RESPONSIVE MOBILE & SMALL TABLET OVERRIDES (<= 900px)
-   ========================================================================== */
-@media (max-width: 900px) {
-  html,
-  body,
-  .bobo-chau-portfolio-viewport,
-  .bobo-chau-portfolio {
-    max-width: 100vw;
-    width: 100% !important;
-    min-width: 0 !important;
-    overflow-x: clip !important;
-  }
-
-  .bobo-chau-portfolio-viewport {
-    display: block;
-    height: auto !important;
-  }
-
-  .bobo-chau-portfolio {
-    transform: none !important;
-    left: 0 !important;
-    right: 0 !important;
-    margin: 0 !important;
-    border-left: 0;
-    border-right: 0;
-  }
-
-  .bobo-chau-portfolio,
-  .bobo-chau-portfolio * {
-    box-sizing: border-box;
-  }
-
-  .bobo-chau-portfolio .navigation,
-  .bobo-chau-portfolio .introduction,
-  .bobo-chau-portfolio .design-projects,
-  .bobo-chau-portfolio .research-projects,
-  .bobo-chau-portfolio .about-and-CV,
-  .bobo-chau-portfolio .gallery,
-  .bobo-chau-portfolio .contact {
-    padding-left: 20px;
-    padding-right: 20px;
-  }
-
-  .bobo-chau-portfolio .navigation {
-    flex-wrap: wrap;
-    gap: 10px 16px;
-    padding-top: 20px;
-    padding-bottom: 16px;
-  }
-
-  /* Intro: "Bobo Chau" */
-  .bobo-chau-portfolio .introduction {
-    height: auto;
-    padding-top: 32px;
-    padding-bottom: 36px;
-    gap: 12px;
-  }
-
-  .bobo-chau-portfolio .introduction .text-wrapper-2,
-  .bobo-chau-portfolio .gallery .title,
-  .bobo-chau-portfolio .about-and-CV .text-wrapper-5 {
-    position: static !important;
-    float: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: auto !important;
-    transform: none !important;
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-    letter-spacing: -0.03em !important;
-  }
-
-  .bobo-chau-portfolio .introduction .text-wrapper-2,
-  .bobo-chau-portfolio .gallery .title {
-    font-size: clamp(40px, 13vw, 68px) !important;
-    line-height: 1.02 !important;
-  }
-
-  .bobo-chau-portfolio .text-wrapper-11,
-  .bobo-chau-portfolio .text-wrapper-12 {
-    letter-spacing: -0.03em !important;
-  }
-
-  /* Design projects & banners */
-  .bobo-chau-portfolio .design-projects {
-    padding-top: 28px;
-    padding-bottom: 52px;
-    gap: 20px;
-  }
-
-  .bobo-chau-portfolio .design-projects .div-2 {
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .bobo-chau-portfolio .element-DESIGN-PROJECTS {
-    width: auto;
-    text-align: left;
-  }
-
-  .bobo-chau-portfolio .design-project-grid {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 16px !important;
-    width: 100% !important;
-  }
-
-  .bobo-chau-portfolio .project-slideshow {
-    flex: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    min-height: 190px;
-    aspect-ratio: 16 / 9;
-  }
-
-  .bobo-chau-portfolio .project-slideshow .banner-playground,
-  .bobo-chau-portfolio .project-slideshow .banner-village,
-  .bobo-chau-portfolio .project-slideshow .banner-contest,
-  .bobo-chau-portfolio .project-slideshow .banner-church,
-  .bobo-chau-portfolio .project-slideshow .banner-ashley,
-  .bobo-chau-portfolio .project-slideshow .banner-weed {
-    aspect-ratio: 16 / 9;
-    padding: 14px;
-  }
-
-  .bobo-chau-portfolio .project-slideshow .feature-project-headliner,
-  .bobo-chau-portfolio .project-slideshow .feature-project-title {
-    font-size: clamp(16px, 4.8vw, 24px);
-    line-height: 1.15;
-  }
-
-  /* Research cards -> single column */
-  .bobo-chau-portfolio .research-projects {
-    min-height: auto;
-    padding-top: 36px;
-    padding-bottom: 48px;
-    gap: 24px;
-  }
-
-  .bobo-chau-portfolio .featured-research,
-  .bobo-chau-portfolio .featured-research-2 {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 28px !important;
-    width: 100% !important;
-  }
-
-  .bobo-chau-portfolio .neurohci-research,
-  .bobo-chau-portfolio .smart-home-research,
-  .bobo-chau-portfolio .urban,
-  .bobo-chau-portfolio .digital {
-    flex: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-
-  /* CV section: un-overlap "Bobo Chau" and stack columns */
-  .bobo-chau-portfolio .about-and-CV {
-    padding-top: 40px;
-    padding-bottom: 48px;
-  }
-
-  .bobo-chau-portfolio .cv-content-holder {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 28px !important;
-    width: 100% !important;
-  }
-
-  .bobo-chau-portfolio .CV-columns,
-  .bobo-chau-portfolio .education-and {
-    flex: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-
-  .bobo-chau-portfolio .about-and-CV .text-wrapper-5 {
-    font-size: clamp(28px, 8.5vw, 42px) !important;
-    line-height: 1.12 !important;
-    margin-bottom: 12px;
-  }
-
-  .bobo-chau-portfolio .div-3 {
-    flex-direction: column;
-    gap: 6px;
-  }
-
-  .bobo-chau-portfolio .text-wrapper-8 {
-    flex: none;
-    width: auto;
-  }
-
-  /* Gallery section */
-  .bobo-chau-portfolio .gallery {
-    padding-top: 40px;
-    padding-bottom: 48px;
-    gap: 24px;
-  }
-
-  .bobo-chau-portfolio .gallery-slot > div {
-    display: flex !important;
-    flex-direction: column !important;
-    gap: 12px !important;
-    width: 100% !important;
-  }
-
-  .bobo-chau-portfolio .gallery-slot img {
-    flex: none !important;
-    width: 100% !important;
-    max-width: 100% !important;
-  }
-
-  /* Contact & footer */
-  .bobo-chau-portfolio .contact {
-    padding-top: 40px;
-    padding-bottom: 32px;
-    gap: 20px;
-  }
-
-  .bobo-chau-portfolio .contact .text-wrapper-14 {
-    font-size: clamp(24px, 7.5vw, 36px) !important;
-    line-height: 1.15 !important;
-    white-space: normal !important;
-    overflow-wrap: anywhere;
-    max-width: 100%;
-  }
-
-  .bobo-chau-portfolio .text-wrapper-15 {
-    font-size: 16px;
-    overflow-wrap: anywhere;
-  }
-
-  .bobo-chau-portfolio .contact .div-2,
-  .bobo-chau-portfolio .contact .footer-meta {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px 16px;
-  }
-
-  /* Modals on mobile */
+@media (max-width: 700px) {
   .info-panel-slideshow,
-  .portfolio-detail-modal {
-    padding: 12px;
-  }
-
+  .portfolio-detail-modal { padding: 14px; }
   .info-panel-slideshow .info-panel,
   .portfolio-detail-modal .info-panel {
     width: 100%;
-    max-height: 92vh;
-    padding: 16px;
+    max-height: 94vh;
+    padding: 18px;
+    gap: 13px;
+  }
+  .info-panel-slideshow .info-panel-image,
+  .portfolio-detail-modal .info-panel-image { max-height: 240px; }
+  .info-panel-slideshow .info-panel-title,
+  .portfolio-detail-modal .info-panel-title { font-size: 22px; }
+  .portfolio-detail-modal.is-research-detail .info-panel {
+    padding: 20px;
+    gap: 14px;
+  }
+  .portfolio-detail-modal.is-research-detail .info-panel-title {
+    font-size: 28px;
+  }
+  .portfolio-detail-modal.is-research-detail .research-credits {
+    margin-top: 12px;
   }
 }
