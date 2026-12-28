@@ -135,13 +135,6 @@ a {
   background-color: #1d1e1c;
 }
 
-.bobo-chau-portfolio .project-slideshow img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
 .bobo-chau-portfolio .project-slideshow .banner-playground,
 .bobo-chau-portfolio .project-slideshow .banner-village,
 .bobo-chau-portfolio .project-slideshow .banner-contest,
@@ -155,9 +148,6 @@ a {
   flex-direction: column;
   justify-content: flex-end;
   color: #f3f3ec;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
 }
 
 .bobo-chau-portfolio .project-slideshow .feature-project-headliner,
@@ -169,7 +159,7 @@ a {
 }
 
 /* ==========================================================================
-   RESEARCH PROJECTS GRID (2x2 ON DESKTOP)
+   RESEARCH PROJECTS GRID
    ========================================================================== */
 .bobo-chau-portfolio .research-projects {
   display: flex;
@@ -386,7 +376,6 @@ a {
     box-sizing: border-box;
   }
 
-  /* Tighter side margins across all sections on mobile */
   .bobo-chau-portfolio .navigation,
   .bobo-chau-portfolio .introduction,
   .bobo-chau-portfolio .design-projects,
@@ -394,23 +383,23 @@ a {
   .bobo-chau-portfolio .about-and-CV,
   .bobo-chau-portfolio .gallery,
   .bobo-chau-portfolio .contact {
-    padding-left: 12px;
-    padding-right: 12px;
+    padding-left: 20px;
+    padding-right: 20px;
   }
 
   .bobo-chau-portfolio .navigation {
     flex-wrap: wrap;
-    gap: 8px 12px;
-    padding-top: 16px;
-    padding-bottom: 14px;
+    gap: 10px 16px;
+    padding-top: 20px;
+    padding-bottom: 16px;
   }
 
   /* Intro: "Bobo Chau" */
   .bobo-chau-portfolio .introduction {
     height: auto;
-    padding-top: 24px;
-    padding-bottom: 28px;
-    gap: 10px;
+    padding-top: 32px;
+    padding-bottom: 36px;
+    gap: 12px;
   }
 
   .bobo-chau-portfolio .introduction .text-wrapper-2,
@@ -429,7 +418,7 @@ a {
 
   .bobo-chau-portfolio .introduction .text-wrapper-2,
   .bobo-chau-portfolio .gallery .title {
-    font-size: clamp(38px, 13.5vw, 64px) !important;
+    font-size: clamp(40px, 13vw, 68px) !important;
     line-height: 1.02 !important;
   }
 
@@ -438,16 +427,16 @@ a {
     letter-spacing: -0.03em !important;
   }
 
-  /* Design projects & portrait slideshow banners */
+  /* Design projects & banners */
   .bobo-chau-portfolio .design-projects {
-    padding-top: 24px;
-    padding-bottom: 44px;
-    gap: 16px;
+    padding-top: 28px;
+    padding-bottom: 52px;
+    gap: 20px;
   }
 
   .bobo-chau-portfolio .design-projects .div-2 {
     flex-direction: column;
-    gap: 6px;
+    gap: 8px;
   }
 
   .bobo-chau-portfolio .element-DESIGN-PROJECTS {
@@ -458,7 +447,7 @@ a {
   .bobo-chau-portfolio .design-project-grid {
     display: flex !important;
     flex-direction: column !important;
-    gap: 12px !important;
+    gap: 16px !important;
     width: 100% !important;
   }
 
@@ -466,15 +455,8 @@ a {
     flex: none !important;
     width: 100% !important;
     max-width: 100% !important;
-    min-height: 0;
-    aspect-ratio: 3 / 4;
-  }
-
-  .bobo-chau-portfolio .project-slideshow img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    object-position: center 30%;
+    min-height: 190px;
+    aspect-ratio: 16 / 9;
   }
 
   .bobo-chau-portfolio .project-slideshow .banner-playground,
@@ -483,42 +465,29 @@ a {
   .bobo-chau-portfolio .project-slideshow .banner-church,
   .bobo-chau-portfolio .project-slideshow .banner-ashley,
   .bobo-chau-portfolio .project-slideshow .banner-weed {
-    width: 100%;
-    height: 100%;
-    aspect-ratio: 3 / 4;
-    padding: 16px;
-    background-size: cover;
-    background-position: center 30%;
-    background-repeat: no-repeat;
-  }
-
-  .bobo-chau-portfolio .project-slideshow .banner-playground {
-    background-position: center 25%;
-  }
-
-  .bobo-chau-portfolio .project-slideshow .banner-ashley {
-    background-position: center 15%;
+    aspect-ratio: 16 / 9;
+    padding: 14px;
   }
 
   .bobo-chau-portfolio .project-slideshow .feature-project-headliner,
   .bobo-chau-portfolio .project-slideshow .feature-project-title {
-    font-size: clamp(20px, 6vw, 28px);
-    line-height: 1.12;
+    font-size: clamp(16px, 4.8vw, 24px);
+    line-height: 1.15;
   }
 
-  /* Research 2x2 -> single-column vertical list */
+  /* Research cards -> single column */
   .bobo-chau-portfolio .research-projects {
     min-height: auto;
-    padding-top: 32px;
-    padding-bottom: 40px;
-    gap: 20px;
+    padding-top: 36px;
+    padding-bottom: 48px;
+    gap: 24px;
   }
 
   .bobo-chau-portfolio .featured-research,
   .bobo-chau-portfolio .featured-research-2 {
     display: flex !important;
     flex-direction: column !important;
-    gap: 24px !important;
+    gap: 28px !important;
     width: 100% !important;
   }
 
@@ -529,35 +498,18 @@ a {
     flex: none !important;
     width: 100% !important;
     max-width: 100% !important;
-    padding-bottom: 20px;
-    border-bottom: 1px solid #d6d5cc;
-  }
-
-  .bobo-chau-portfolio .digital {
-    padding-bottom: 0;
-    border-bottom: 0;
-  }
-
-  .bobo-chau-portfolio .neurohci-research img,
-  .bobo-chau-portfolio .smart-home-research img,
-  .bobo-chau-portfolio .urban img,
-  .bobo-chau-portfolio .digital img {
-    width: 100%;
-    aspect-ratio: 16 / 10;
-    object-fit: cover;
-    object-position: center;
   }
 
   /* CV section: un-overlap "Bobo Chau" and stack columns */
   .bobo-chau-portfolio .about-and-CV {
-    padding-top: 32px;
-    padding-bottom: 40px;
+    padding-top: 40px;
+    padding-bottom: 48px;
   }
 
   .bobo-chau-portfolio .cv-content-holder {
     display: flex !important;
     flex-direction: column !important;
-    gap: 24px !important;
+    gap: 28px !important;
     width: 100% !important;
   }
 
@@ -576,7 +528,7 @@ a {
 
   .bobo-chau-portfolio .div-3 {
     flex-direction: column;
-    gap: 4px;
+    gap: 6px;
   }
 
   .bobo-chau-portfolio .text-wrapper-8 {
@@ -586,19 +538,15 @@ a {
 
   /* Gallery section */
   .bobo-chau-portfolio .gallery {
-    padding-top: 32px;
-    padding-bottom: 40px;
-    gap: 18px;
-  }
-
-  .bobo-chau-portfolio .gallery-slot {
-    gap: 10px;
+    padding-top: 40px;
+    padding-bottom: 48px;
+    gap: 24px;
   }
 
   .bobo-chau-portfolio .gallery-slot > div {
     display: flex !important;
     flex-direction: column !important;
-    gap: 10px !important;
+    gap: 12px !important;
     width: 100% !important;
   }
 
@@ -606,15 +554,13 @@ a {
     flex: none !important;
     width: 100% !important;
     max-width: 100% !important;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
   }
 
   /* Contact & footer */
   .bobo-chau-portfolio .contact {
-    padding-top: 32px;
-    padding-bottom: 28px;
-    gap: 16px;
+    padding-top: 40px;
+    padding-bottom: 32px;
+    gap: 20px;
   }
 
   .bobo-chau-portfolio .contact .text-wrapper-14 {
@@ -634,19 +580,19 @@ a {
   .bobo-chau-portfolio .contact .footer-meta {
     display: flex;
     flex-wrap: wrap;
-    gap: 8px 14px;
+    gap: 8px 16px;
   }
 
   /* Modals on mobile */
   .info-panel-slideshow,
   .portfolio-detail-modal {
-    padding: 10px;
+    padding: 12px;
   }
 
   .info-panel-slideshow .info-panel,
   .portfolio-detail-modal .info-panel {
     width: 100%;
     max-height: 92vh;
-    padding: 14px;
+    padding: 16px;
   }
 }
